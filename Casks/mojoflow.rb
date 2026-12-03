@@ -1,6 +1,6 @@
 cask "mojoflow" do
-  version "0.12.5"
-  sha256 "0dacadbc33bc6cc647566182d3b6e524fa941065b650c7f4056d15d992dd52d6"
+  version "0.12.6"
+  sha256 "8e297ac9bfb7a439bc6cc0cb2572701433d9bda9e530fdd57f1b2796e7b1e248"
 
   url "https://github.com/Mojo-Up/mojoflow-releases/releases/download/v#{version}/MojoFlow-#{version}-mac-arm64.zip"
   name "MojoFlow"
