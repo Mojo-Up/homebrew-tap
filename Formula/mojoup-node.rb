@@ -1,25 +1,25 @@
 class MojoupNode < Formula
   desc "Headless AI Workbench node: runs agent teams on a machine without a screen"
   homepage "https://github.com/Mojo-Up/ai-workbench-releases"
-  version "0.92.59"
+  version "0.92.62"
   # Free to use, not open source (LICENSE in the releases repository); no SPDX identifier says that.
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.59/MojoUp-AI-Workbench-Node-0.92.59-darwin-arm64.tar.gz"
-      sha256 "65e60ce6663a6fa841e72f3239f7f07d7128a3a4087c73016148742b8b4b2c96"
+      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.62/MojoUp-AI-Workbench-Node-0.92.62-darwin-arm64.tar.gz"
+      sha256 "0ffd4eb9ee8339f8f32f84b5fd5a06b8579c62ccc79fbd7662d351c2f5b47132"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.59/MojoUp-AI-Workbench-Node-0.92.59-linux-arm64.tar.gz"
-      sha256 "29e0870d1620d07a40b6bab588a3adda77ddb5771de468b6dbdb269278321326"
+      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.62/MojoUp-AI-Workbench-Node-0.92.62-linux-arm64.tar.gz"
+      sha256 "2605f5703f875b268fc87b06e1b5b7a861f7f5a8ee709473418560e9e9974039"
     end
     on_intel do
-      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.59/MojoUp-AI-Workbench-Node-0.92.59-linux-x64.tar.gz"
-      sha256 "5666290727946570b59351c657e049e9473ef867515a40f7577d5ac823ed7212"
+      url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v0.92.62/MojoUp-AI-Workbench-Node-0.92.62-linux-x64.tar.gz"
+      sha256 "e067916204b5629497d382db7bc2fbb2baa5436e7e47f8d92fc4d54233d0feef"
     end
   end
 
