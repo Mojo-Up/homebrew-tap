@@ -1,7 +1,7 @@
 cask "ai-workbench" do
 
-  version "0.92.62"
-  sha256 "706315c026853549c735e210106f65e4f5373d2b8a335e973fb09738f0170377"
+  version "0.92.63"
+  sha256 "e6ce7f499a07875fcdf3656152fe3fb8f3a663975ca478c76d391a2c60b906d9"
 
   url "https://github.com/Mojo-Up/ai-workbench-releases/releases/download/v#{version}/mju-ai-workbench-desktop-#{version}-mac-arm64.dmg"
   name "AI Workbench"
